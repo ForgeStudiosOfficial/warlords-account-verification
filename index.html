@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Account Verified | NOVA CITY</title>
+  <meta name="theme-color" content="#08080d">
+  <title>Account Verified | WARLORDS</title>
 
   <style>
     * {
@@ -18,9 +19,10 @@
       justify-content: center;
       align-items: center;
       padding: 20px;
-      background: #080b18;
+      background:
+        radial-gradient(ellipse at center, #292116 0%, #11100e 45%, #08080d 100%);
       font-family: Arial, sans-serif;
-      color: white;
+      color: #ffffff;
     }
 
     .container {
@@ -28,10 +30,12 @@
       max-width: 520px;
       padding: 45px 28px;
       text-align: center;
-      background: #11182d;
-      border: 1px solid #293858;
+      background: linear-gradient(145deg, #1c1914, #0d0c0a);
+      border: 1px solid #9b793b;
       border-radius: 20px;
-      box-shadow: 0 0 45px rgba(118, 84, 232, 0.15);
+      box-shadow:
+        0 0 45px rgba(201, 164, 76, 0.13),
+        inset 0 0 25px rgba(201, 164, 76, 0.035);
     }
 
     .logo {
@@ -43,23 +47,32 @@
 
     .line {
       height: 2px;
-      background: #7654e8;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        #9b793b,
+        #f0d58a,
+        #9b793b,
+        transparent
+      );
       margin-bottom: 35px;
     }
 
     h1 {
       font-size: 30px;
+      color: #f0d58a;
       margin-bottom: 15px;
+      letter-spacing: 1px;
     }
 
     h2 {
-      color: #a78bfa;
+      color: #d5b45c;
       font-size: 21px;
       margin-bottom: 20px;
     }
 
     p {
-      color: #cbd5e1;
+      color: #d0cbd0;
       font-size: 16px;
       line-height: 1.8;
     }
@@ -68,17 +81,33 @@
       display: inline-block;
       margin-top: 22px;
       padding: 12px 20px;
-      border: 1px solid #7654e8;
+      border: 1px solid #b18c43;
       border-radius: 8px;
-      color: #c4b5fd;
+      color: #f0d58a;
       font-size: 13px;
-      letter-spacing: 1px;
+      letter-spacing: 1.5px;
+      background: rgba(201, 164, 76, 0.07);
     }
 
     footer {
       margin-top: 35px;
-      color: #64748b;
+      color: #918574;
       font-size: 12px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 35px 20px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      h2 {
+        font-size: 19px;
+      }
     }
   </style>
 </head>
@@ -88,15 +117,15 @@
 
     <img
       class="logo"
-      src="https://jajnqnmquxjgwezweoqu.supabase.co/storage/v1/object/public/nova-city-assets/95ae04d6-a38c-4a6a-8f01-b1e9ed958bdf.png"
-      alt="NOVA CITY"
+      src="https://jajnqnmquxjgwezweoqu.supabase.co/storage/v1/object/public/nova-city-assets/WARLORDS_Logo_Email.png"
+      alt="WARLORDS"
     >
 
     <div class="line"></div>
 
     <h1>ACCOUNT VERIFIED!</h1>
 
-    <h2>Welcome to NOVA CITY!</h2>
+    <h2>Welcome to WARLORDS!</h2>
 
     <p>Your account is now active.</p>
 
@@ -107,11 +136,10 @@
     </div>
 
     <footer>
-      NOVA CITY © 2026<br>
-      Your city, your rules.
+      Forge Studios © 2026<br>
+      PLAY • FIGHT • CONQUER
     </footer>
 
   </main>
 </body>
 </html>
-
